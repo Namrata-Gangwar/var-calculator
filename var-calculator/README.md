@@ -38,7 +38,6 @@ var-calculator/
 
 This project currently uses **synthetic but realistically-calibrated price data** — matched to real-world volatility, drift, and correlation characteristics of Indian banking, Indian energy, and US large-cap equities, with fat-tailed returns via a Student's t-distribution (mimicking real market behavior more accurately than a normal distribution). See `src/generate_data.py` for details.
 
-**To use real market data:** replace `data/portfolio_prices.csv` with actual historical prices (via `yfinance`, NSE/BSE data, or any source) — the VaR engine is fully data-source agnostic and requires no code changes.
 
 ## Key results (on synthetic data)
 
@@ -54,9 +53,6 @@ This project currently uses **synthetic but realistically-calibrated price data*
 - GARCH volatility modeling for time-varying (rather than constant) volatility
 - Live market data integration
 
-## Resume bullet
-
-> Built a Value-at-Risk engine comparing Historical, Parametric, and Monte Carlo methods across a multi-asset portfolio; implemented Conditional VaR and validated model calibration via Kupiec's Proportion-of-Failures backtest.
 
 ## Tech stack
 
